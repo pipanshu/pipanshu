@@ -20,9 +20,8 @@
 ---
 
 ### 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=pipanshu&show_icons=true)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pipanshu&layout=compact)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pipanshu&theme=radical)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=pipanshu&theme=radical)
 
 ---
 
